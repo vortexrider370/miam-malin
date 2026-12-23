@@ -1,0 +1,11 @@
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const { chromium } = require('/opt/npm-tools/node_modules/playwright/index.js');
+const b = await chromium.launch();
+const p = await b.newPage({ viewport: { width: 1280, height: 760 }, deviceScaleFactor: 1 });
+await p.goto('http://localhost:4173/');
+await p.waitForTimeout(1300);
+await p.screenshot({ path: 'tests/fade-check.png' });
+const over = await p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
+console.log(over ? 'FAIL débordement horizontal' : 'PASS pas de débordement horizontal');
+await b.close();

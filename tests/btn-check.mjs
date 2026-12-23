@@ -1,0 +1,11 @@
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const { chromium } = require('/opt/npm-tools/node_modules/playwright/index.js');
+const b = await chromium.launch();
+const p = await b.newPage({ viewport: { width: 1280, height: 300 }, deviceScaleFactor: 2 });
+await p.goto('http://localhost:4173/');
+await p.waitForTimeout(1200);
+await p.screenshot({ path: 'tests/btn-check.png', clip: { x: 0, y: 0, width: 1280, height: 300 } });
+const bw = await p.evaluate(() => getComputedStyle(document.querySelector('.nav-links .btn-primary')).borderTopWidth);
+console.log(bw === '0px' ? 'PASS bordure nette supprimée' : 'FAIL bordure ' + bw);
+await b.close();

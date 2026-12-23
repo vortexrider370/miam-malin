@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f1e6" />
+    <meta name="description" content="Miam Malin vous aide à cuisiner avec ce que vous avez et à acheter seulement ce qui manque." />
+    <title>Miam Malin — cuisinez avec ce que vous avez</title>
+    <link rel="stylesheet" href="/src/landing/landing.css" />
+  </head>
+  <body>
+    <a href="#contenu" class="skip-link">Aller au contenu</a>
+
+    <header class="site-header">
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#top" class="logo" aria-label="Miam Malin, accueil">
+          <span class="logo-mark" aria-hidden="true">🥕</span> Miam Malin
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-liens">
+          <span class="sr-only">Menu</span>
+          <span aria-hidden="true">☰</span>
+        </button>
+        <div id="menu-liens" class="nav-links" hidden>
+          <a href="#comment-ca-marche">Comment ça marche</a>
+          <a href="#fonctionnalites">Fonctionnalités</a>
+          <a href="#faq">FAQ</a>
+          <a href="app.html">Se connecter</a>
+          <a class="btn btn-small btn-primary" href="app.html">Essayer gratuitement</a>
+        </div>
+      </nav>
+    </header>
+
+    <div class="bubbles" aria-hidden="true">
+      <div class="bubbles-track">
+        <span class="bubble b0"><span class="bubble-emoji" aria-hidden="true">🥚</span>Œufs</span><span class="bubble b1"><span class="bubble-emoji" aria-hidden="true">🍅</span>Tomates</span><span class="bubble b2"><span class="bubble-emoji" aria-hidden="true">🥛</span>Lait</span><span class="bubble b3"><span class="bubble-emoji" aria-hidden="true">🍝</span>Pâtes</span><span class="bubble b0"><span class="bubble-emoji" aria-hidden="true">🌿</span>Basilic</span><span class="bubble b1"><span class="bubble-emoji" aria-hidden="true">🥕</span>Carottes</span><span class="bubble b2"><span class="bubble-emoji" aria-hidden="true">🍚</span>Riz</span><span class="bubble b3"><span class="bubble-emoji" aria-hidden="true">🧀</span>Emmental</span><span class="bubble b0"><span class="bubble-emoji" aria-hidden="true">🥔</span>Pommes de terre</span><span class="bubble b1"><span class="bubble-emoji" aria-hidden="true">🥣</span>Lentilles</span>
+        <span class="bubble b3"><span class="bubble-emoji" aria-hidden="true">🥚</span>Œufs</span><span class="bubble b0"><span class="bubble-emoji" aria-hidden="true">🍅</span>Tomates</span><span class="bubble b1"><span class="bubble-emoji" aria-hidden="true">🥛</span>Lait</span><span class="bubble b2"><span class="bubble-emoji" aria-hidden="true">🍝</span>Pâtes</span><span class="bubble b3"><span class="bubble-emoji" aria-hidden="true">🌿</span>Basilic</span><span class="bubble b0"><span class="bubble-emoji" aria-hidden="true">🥕</span>Carottes</span><span class="bubble b1"><span class="bubble-emoji" aria-hidden="true">🍚</span>Riz</span><span class="bubble b2"><span class="bubble-emoji" aria-hidden="true">🧀</span>Emmental</span><span class="bubble b3"><span class="bubble-emoji" aria-hidden="true">🥔</span>Pommes de terre</span><span class="bubble b0"><span class="bubble-emoji" aria-hidden="true">🥣</span>Lentilles</span>
+      </div>
+    </div>
+
+    <main id="contenu">
+      <section class="hero" id="top">
+        <div class="blob blob-1" aria-hidden="true"></div>
+        <div class="blob blob-2" aria-hidden="true"></div>
+        <span class="ornament o1" aria-hidden="true">🥕</span>
+        <span class="ornament o2" aria-hidden="true">🍅</span>
+        <span class="ornament o3" aria-hidden="true">🥚</span>
+        <span class="ornament o4" aria-hidden="true">🧀</span>
+        <span class="ornament o5" aria-hidden="true">🌿</span>
+        <span class="ornament o6" aria-hidden="true">🍋</span>
+
+        <div class="hero-text anim-rise">
+          <h1 class="hero-title">Dans ton frigo, il y a<br />déjà le prochain repas.</h1>
+          <p class="lead">Suis tes aliments, cuisine avec ce que tu as, achète seulement le reste.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-large" href="app.html">Essayer gratuitement</a>
+            <a class="btn btn-ghost btn-large" href="#comment-ca-marche">Voir comment ça marche</a>
+          </div>
+          <p class="reassure">Simple à utiliser, même quand le frigo semble vide.</p>
+        </div>
+
+        <div class="hero-visual anim-rise delay-2" aria-hidden="true">
+          <div class="visual-card visual-stock">
+            <p class="visual-title">Dans ton frigo</p>
+            <ul>
+              <li><span>🥚 Œufs</span><em>6</em></li>
+              <li><span>🥛 Lait</span><em class="warn">2 jours</em></li>
+              <li><span>🍅 Tomates</span><em class="warn">demain</em></li>
+            </ul>
+          </div>
+          <div class="visual-card visual-recipe">
+            <p class="visual-title">🍳 Omelette aux herbes</p>
+            <p class="visual-sub">10 min · 2 personnes</p>
+            <span class="pill">Il manque 1 ingrédient</span>
+          </div>
+          <div class="visual-card visual-list">
+            <p class="visual-title">🛒 Liste de courses</p>
+            <ul>
+              <li><span class="check"></span>Herbes fraîches</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="comment-ca-marche" aria-labelledby="titre-comment">
+        <h2 id="titre-comment">Comment ça marche</h2>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">1</span>
+            <div>
+              <h3>Ajoute ce que tu as</h3>
+              <p>Quelques secondes par aliment.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">2</span>
+            <div>
+              <h3>Trouve une recette</h3>
+              <p>Des idées simples, adaptées à ton stock.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">3</span>
+            <div>
+              <h3>Achète le reste</h3>
+              <p>Seuls les ingrédients manquants partent dans ta liste.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section section-alt reveal" id="fonctionnalites" aria-labelledby="titre-fonctions">
+        <h2 id="titre-fonctions">Fonctionnalités</h2>
+        <div class="feature-grid">
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🧺</span>
+            <h3>Ton stock</h3>
+            <p>Quantités et dates limites, les plus urgentes en premier.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">📖</span>
+            <h3>Des recettes</h3>
+            <p>Celles que tu peux faire maintenant.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">🛒</span>
+            <h3>Une liste de courses</h3>
+            <p>Les manquants, sans doublon.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-icon" aria-hidden="true">📅</span>
+            <h3>Un planning</h3>
+            <p>Quelques repas prévus à l'avance.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="apercu" aria-labelledby="titre-apercu">
+        <h2 id="titre-apercu">Dans l’application</h2>
+        <div class="phone reveal" role="img" aria-label="Aperçu sur téléphone : le stock avec deux aliments à utiliser bientôt, la recette Omelette aux herbes qui manque d’un ingrédient, et la liste de courses avec les herbes fraîches.">
+          <div class="iphone">
+            <div class="island" aria-hidden="true"></div>
+            <div class="statusbar" aria-hidden="true">
+              <span class="sb-time">9:41</span>
+              <span class="sb-icons">
+                <span class="signal"><i></i><i></i><i></i><i></i></span>
+                <span class="battery"><span class="battery-level"></span></span>
+              </span>
+            </div>
+            <div class="phone-screen reveal-stagger">
+              <p class="phone-title">Mon stock</p>
+              <div class="phone-row"><span>🥚 Œufs</span><span class="tag ok">6</span></div>
+              <div class="phone-row"><span>🥛 Lait</span><span class="tag soon">2 jours</span></div>
+              <div class="phone-row"><span>🍅 Tomates</span><span class="tag soon">demain</span></div>
+              <div class="phone-row"><span>🧀 Emmental</span><span class="tag ok">10 jours</span></div>
+
+              <p class="phone-title">🍳 Omelette aux herbes</p>
+              <p class="phone-sub">Il manque les herbes fraîches.</p>
+
+              <p class="phone-title">🛒 À acheter</p>
+              <div class="phone-row"><span>☐ Herbes fraîches</span><span class="muted">5 g</span></div>
+            </div>
+            <div class="home-indicator" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt reveal" id="confiance" aria-labelledby="titre-confiance">
+        <h2 id="titre-confiance">Tes données, sous ton contrôle</h2>
+        <ul class="trust-list">
+          <li><strong>Enregistrées sur ton appareil.</strong> Un compte protégé par mot de passe.</li>
+          <li><strong>Modifiables ou supprimables à tout moment.</strong></li>
+          <li><strong>Aucune recette ne t’oblige à acheter.</strong> Tu choisis.</li>
+        </ul>
+      </section>
+
+      <section class="section reveal" id="faq" aria-labelledby="titre-faq">
+        <h2 id="titre-faq">Questions fréquentes</h2>
+        <div class="faq">
+          <details>
+            <summary>Est-ce gratuit ?</summary>
+            <p>Oui, pendant la version de lancement. Rien n’est promis pour la suite.</p>
+          </details>
+          <details>
+            <summary>Faut-il un compte ?</summary>
+            <p>Oui, un compte avec pseudo et mot de passe. Il est pour l’instant limité à cet appareil.</p>
+          </details>
+          <details>
+            <summary>Comment sont choisies les recettes ?</summary>
+            <p>Selon les aliments que tu as enregistrés.</p>
+          </details>
+          <details>
+            <summary>Et si un ingrédient manque ?</summary>
+            <p>Il part dans ta liste de courses, en quantité manquante seulement.</p>
+          </details>
+          <details>
+            <summary>Le scan de codes-barres marche-t-il ?</summary>
+            <p>Selon ton navigateur. Sinon, saisis le code à la main.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section cta-final reveal" aria-labelledby="titre-cta">
+        <h2 id="titre-cta">On regarde ce qu’on peut cuisiner ?</h2>
+        <a class="btn btn-primary btn-large" href="app.html">Essayer gratuitement</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <nav aria-label="Liens utiles">
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="cgu.html">CGU</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="muted">© Miam Malin</p>
+    </footer>
+
+    <script type="module" src="/src/landing/landing.js"></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const { chromium } = require('/opt/npm-tools/node_modules/playwright/index.js');
+const b = await chromium.launch();
+const p = await b.newPage({ viewport: { width: 1280, height: 860 }, deviceScaleFactor: 2 });
+await p.goto('http://localhost:4173/');
+await p.waitForTimeout(1300);
+await p.screenshot({ path: 'tests/v-hero.png', clip: { x: 0, y: 60, width: 1280, height: 620 } });
+await p.evaluate(() => document.querySelector('.phone').scrollIntoView({ block: 'center' }));
+await p.waitForTimeout(1500);
+await p.locator('.phone').screenshot({ path: 'tests/v-phone.png' });
+await b.close();
