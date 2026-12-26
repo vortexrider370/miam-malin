@@ -533,3 +533,8 @@ small { font-size: 0.85em; }
   padding-left: max(1.25rem, calc((100% - 1120px) / 2));
   padding-right: max(1.25rem, calc((100% - 1120px) / 2));
 }
+
+
+/* Mention des tarifs sous le dernier appel à l'action. */
+.cta-note { margin: 1rem auto 0; max-width: 36rem; color: #5b5646; }
+.cta-note a { color: inherit; text-decoration: underline; }
