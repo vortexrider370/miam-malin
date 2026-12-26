@@ -1,4 +1,6 @@
 import { useCallback, useEffect, useMemo, useReducer, useState } from 'react';
+import { reminderDue, reminderMessage, notificationsSupported } from './lib/reminders.js';
+import { toDateStr } from './lib/utils.js';
 import { reducer } from './lib/reducer.js';
 import { loadState, saveState } from './lib/storage.js';
 import { getCurrentAccount, logout, deleteAccount } from './lib/accounts.js';
@@ -58,6 +60,14 @@ function Workspace({ account, onLogout, onDelete }) {
   useEffect(() => {
     document.documentElement.dataset.theme = state.prefs.theme === 'sombre' ? 'sombre' : 'clair';
   }, [state.prefs.theme]);
+
+  // Rappels de péremption (Premium) : une notification par jour, si l'autorisation est accordée.
+  useEffect(() => {
+    const items = reminderDue(state.prefs, state.stock, new Date());
+    if (!items || !notificationsSupported() || Notification.permission !== 'granted') return;
+    new Notification('Miam Malin', { body: reminderMessage(items) });
+    dispatch({ type: 'prefs/update', prefs: { lastReminderDay: toDateStr(new Date()) } });
+  }, [state.prefs, state.stock]);
 
   useEffect(() => {
     if (!toast) return undefined;

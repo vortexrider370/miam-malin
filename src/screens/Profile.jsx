@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { PageHeader, Card, ConfirmDialog } from '../components/ui.jsx';
+import { notificationsSupported } from '../lib/reminders.js';
 
 export default function Profile({ state, dispatch, notify, account, onLogout, onDelete }) {
   const { prefs } = state;
@@ -22,6 +23,39 @@ export default function Profile({ state, dispatch, notify, account, onLogout, on
             Supprimer mon compte et mes données
           </button>
         </div>
+      </Card>
+
+      <Card>
+        <h2>Rappels de péremption</h2>
+        {prefs.plan !== 'premium' ? (
+          <p className="muted small">Fonction Premium, bientôt disponible. Elle n'est pas encore en vente.</p>
+        ) : (
+          <>
+            <label className="check">
+              <input
+                type="checkbox"
+                checked={!!prefs.rappels}
+                onChange={async (e) => {
+                  if (!e.target.checked) {
+                    update({ rappels: false });
+                    return;
+                  }
+                  if (!notificationsSupported()) {
+                    notify('Les notifications ne sont pas disponibles sur ce navigateur.');
+                    return;
+                  }
+                  const result = await Notification.requestPermission();
+                  if (result === 'granted') update({ rappels: true });
+                  else notify('Notifications refusées. Autorisez-les dans les réglages du navigateur.');
+                }}
+              />
+              Me prévenir la veille et le jour même
+            </label>
+            <p className="muted small">
+              Les rappels s'affichent quand Miam Malin est ouvert dans un navigateur. Sans serveur, ils ne partent pas quand l'application est fermée.
+            </p>
+          </>
+        )}
       </Card>
 
       <Card>
