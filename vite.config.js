@@ -16,6 +16,8 @@ export default defineConfig({
         cgu: resolve(import.meta.dirname, 'cgu.html'),
         cookies: resolve(import.meta.dirname, 'cookies.html'),
         contact: resolve(import.meta.dirname, 'contact.html'),
+        tarifs: resolve(import.meta.dirname, 'tarifs.html'),
+        cgv: resolve(import.meta.dirname, 'cgv.html'),
       },
     },
   },
